@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-11-28T05:35:03.208Z",
-  "lastSuccessfulScanAt": "2026-11-28T05:35:03.208Z",
+  "lastAttemptAt": "2026-11-29T04:41:43.078Z",
+  "lastSuccessfulScanAt": "2026-11-29T04:41:43.078Z",
   "result": "review_required",
-  "scanWindowStart": "2026-11-24",
+  "scanWindowStart": "2026-11-25",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-11-28T05:35:03.211Z",
+      "checkedAt": "2026-11-29T04:41:43.079Z",
       "ok": true,
       "listings": [
         {
@@ -46,32 +46,16 @@
           "key": "nghi-quyet-cp",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=509&mode=1",
           "parsed": 50,
-          "inWindow": 1,
+          "inWindow": 0,
           "oldest": "2026-08-13",
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 56,
+      "documentsInWindow": 55,
       "error": null
     }
   ],
-  "documentsAdded": [
-    {
-      "id": "nd-421-2026",
-      "officialNumber": "421/2026/NĐ-CP",
-      "title": "Thay thế Phụ lục II ban hành kèm theo Nghị định số 181/2025/NĐ-CP ngày 01 tháng 7 năm 2025 của Chính phủ quy định chi tiết thi hành một số điều của Luật Thuế giá trị gia tăng được sửa đổi, bổ sung bởi Nghị định số 359/2025/NĐ-CP và Nghị định số 144/2026/NĐ-CP",
-      "textStatus": "ocr-review",
-      "pages": [
-        9
-      ],
-      "driveIds": [
-        null
-      ],
-      "warnings": [
-        "Tệp 1: 9/9 trang lấy chữ bằng OCR (trung bình 83%); trang dưới 80%: 6"
-      ]
-    }
-  ],
+  "documentsAdded": [],
   "documentsPendingReview": [
     {
       "officialNumber": "406/NQ-CP",
@@ -79,7 +63,7 @@
       "issuedDate": "2026-11-24",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220363&classid=509",
       "sourceLocator": "docid=220363",
-      "firstSeenAt": "2026-11-28T05:35:03.208Z",
+      "firstSeenAt": "2026-11-29T04:41:43.078Z",
       "reason": "Nguồn không công bố ngày có hiệu lực"
     }
   ],
@@ -126,7 +110,6 @@
     "95/2026/TT-BGDĐT",
     "167/2026/TT-BTC",
     "83/2026/TT-BXD",
-    "82/2026/TT-BXD",
     "404/NQ-CP",
     "403/NQ-CP",
     "402/NQ-CP",
@@ -136,6 +119,7 @@
     "358/NQ-CP"
   ],
   "alreadyInCatalog": [
+    "421/2026/NĐ-CP",
     "419/2026/NĐ-CP",
     "418/2026/NĐ-CP",
     "412/2026/NĐ-CP",
