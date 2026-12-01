@@ -1747,5 +1747,29 @@ export const INITIAL_DECREES: Decree[] = [
         "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/421_2026_ndcp_26112026-signed.signed.pdf"
       }
     ]
+  },
+  {
+    "id": "nd-424-2026",
+    "number": "424/2026/NĐ-CP",
+    "decree_number": "424/2026/NĐ-CP",
+    "title": "Quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp",
+    "category": "nghi-dinh",
+    "issued_date": "2026-11-27",
+    "effective_date": "2027-02-01",
+    "status": "upcoming",
+    "text_status": "ocr-review",
+    "text_status_note": "Tự động nhập từ vanban.chinhphu.vn. Toàn văn tạo tự động bằng OCR tiếng Việt từ PDF gốc (văn bản chính 5/5 trang; văn bản chính: 5 trang OCR, trung bình 92.2%). Chưa có người đối chiếu — số liệu, điều khoản và dấu có thể sai; luôn đối chiếu PDF gốc trước khi viện dẫn. Trạng thái hiệu lực lấy theo ngày có hiệu lực tại nguồn chính thức; chưa rà soát văn bản sửa đổi/thay thế. Bản lưu Google Drive: đang chờ (chưa cấu hình secret Drive).",
+    "summary": "Trích yếu theo nguồn chính thức: Quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp",
+    "content_url": "/data/content/nd-424-2026.md",
+    "pdf_url": "/data/accounting-laws/nd-424-2026-1.pdf",
+    "source_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220428&classid=1&typegroupid=4",
+    "free_download_url": "https://vanban.chinhphu.vn/?pageid=27160&docid=220428&classid=1&typegroupid=4",
+    "pdf_attachments": [
+      {
+        "label": "424/2026/NĐ-CP — PDF gốc",
+        "pdf_url": "/data/accounting-laws/nd-424-2026-1.pdf",
+        "source_url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf"
+      }
+    ]
   }
 ];

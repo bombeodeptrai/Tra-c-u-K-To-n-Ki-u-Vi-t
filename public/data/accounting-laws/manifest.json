@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-28",
+  "asOf": "2026-12-01",
   "documents": [
     {
       "id": "vbhn-04-2026-lamsan",
@@ -1582,6 +1582,41 @@
         "by": "legal-crawler",
         "sourceId": "vanban.chinhphu.vn",
         "sourceLocator": "docid=220382",
+        "issuer": "Chính phủ",
+        "documentType": "Nghị định"
+      }
+    },
+    {
+      "id": "nd-424-2026",
+      "number": "424/2026/NĐ-CP",
+      "title": "Quy định mức đóng bảo hiểm xã hội bắt buộc vào Quỹ bảo hiểm tai nạn lao động, bệnh nghề nghiệp",
+      "source": "https://vanban.chinhphu.vn/?pageid=27160&docid=220428&classid=1&typegroupid=4",
+      "acquiredAt": "2026-12-01T13:09:17.200Z",
+      "files": [
+        {
+          "url": "https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/11/424_2026_ndcp_27112026-signed.signed.pdf",
+          "localUrl": "/data/accounting-laws/nd-424-2026-1.pdf",
+          "textUrl": "/data/accounting-laws/nd-424-2026-1.json",
+          "bytes": 1991247,
+          "sha256": "ae286f9cce77e3abff7c05d43174036d02c0a3c0d17df9ea44959fbfb3ed2e1a",
+          "pages": 5,
+          "emptyPages": [],
+          "driveUrl": null,
+          "driveId": null,
+          "driveReadbackBytes": null,
+          "driveHashVerified": false,
+          "drivePending": true,
+          "lowConfidencePages": [],
+          "ocrPages": 5,
+          "meanOcrConfidence": 92.2
+        }
+      ],
+      "layoutVerified": false,
+      "status": "extracted-all-pages",
+      "ingest": {
+        "by": "legal-crawler",
+        "sourceId": "vanban.chinhphu.vn",
+        "sourceLocator": "docid=220428",
         "issuer": "Chính phủ",
         "documentType": "Nghị định"
       }
