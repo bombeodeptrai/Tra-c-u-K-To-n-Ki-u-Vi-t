@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "lastAttemptAt": "2026-12-04T12:07:32.474Z",
-  "lastSuccessfulScanAt": "2026-12-04T12:07:32.474Z",
+  "lastAttemptAt": "2026-12-05T05:17:59.386Z",
+  "lastSuccessfulScanAt": "2026-12-05T05:17:59.386Z",
   "result": "review_required",
-  "scanWindowStart": "2026-11-30",
+  "scanWindowStart": "2026-12-01",
   "sources": [
     {
       "sourceId": "vanban.chinhphu.vn",
-      "checkedAt": "2026-12-04T12:07:32.476Z",
+      "checkedAt": "2026-12-05T05:17:59.389Z",
       "ok": true,
       "listings": [
         {
@@ -22,7 +22,7 @@
           "key": "nghi-dinh",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=4",
           "parsed": 50,
-          "inWindow": 6,
+          "inWindow": 1,
           "oldest": "2026-10-06",
           "coverageComplete": true
         },
@@ -38,7 +38,7 @@
           "key": "thong-tu",
           "url": "https://vanban.chinhphu.vn/he-thong-van-ban?classid=1&mode=1&typegroupid=6",
           "parsed": 50,
-          "inWindow": 16,
+          "inWindow": 1,
           "oldest": "2026-11-23",
           "coverageComplete": true
         },
@@ -51,7 +51,7 @@
           "coverageComplete": true
         }
       ],
-      "documentsInWindow": 82,
+      "documentsInWindow": 81,
       "error": null
     }
   ],
@@ -63,7 +63,7 @@
       "issuedDate": "2026-11-30",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220442&classid=1&typegroupid=4",
       "sourceLocator": "docid=220442",
-      "firstSeenAt": "2026-12-04T12:07:32.474Z",
+      "firstSeenAt": "2026-12-05T05:17:59.386Z",
       "reason": "Trích yếu sửa đổi/liên quan văn bản đang có trong thư viện (193/2025/NĐ-CP) — cần rà soát phạm vi và cập nhật trạng thái hiệu lực"
     },
     {
@@ -72,7 +72,7 @@
       "issuedDate": "2026-11-24",
       "officialDetailUrl": "https://vanban.chinhphu.vn/?pageid=27160&docid=220363&classid=509",
       "sourceLocator": "docid=220363",
-      "firstSeenAt": "2026-12-04T12:07:32.474Z",
+      "firstSeenAt": "2026-12-05T05:17:59.386Z",
       "reason": "Nguồn không công bố ngày có hiệu lực"
     }
   ],
@@ -92,7 +92,6 @@
     "415/2026/NĐ-CP",
     "414/2026/NĐ-CP",
     "413/2026/NĐ-CP",
-    "411/2026/NĐ-CP",
     "154/2026/QĐ-CTUBND",
     "119/2026/QĐ-UBND",
     "180/2026/QĐ-UBND",
